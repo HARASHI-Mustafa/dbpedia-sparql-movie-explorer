@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+env/
+outputs/*.csv
+outputs/*.ttl
+.DS_Store

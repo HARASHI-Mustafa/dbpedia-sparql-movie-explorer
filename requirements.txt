@@ -1,0 +1,4 @@
+pandas
+SPARQLWrapper
+rdflib
+jupyter
